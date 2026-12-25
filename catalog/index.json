@@ -1,8 +1,8 @@
 {
   "schema": "xiaole.community.index.v1",
-  "generated_at": "2026-12-25T11:10:23Z",
+  "generated_at": "2026-12-25T12:36:12Z",
   "repository": "Luy0327/xiaole-sq",
-  "commit": "71b7356feecde14a2abe00382c26a2d4333a23d8",
+  "commit": "9313dcd9318de2f249de617921ee2a8829915d3d",
   "items": [
     {
       "schema": "xiaole.community.item.v1",
@@ -30,7 +30,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/characters/general-assistant/character.json",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/characters/general-assistant/character.json",
           "size": 667,
           "sha256": "0467cc4ecca12e7b733d45ef93b406974ee8a0c9215dc2e59632bcb93aa0e37d",
           "media_type": "application/json",
@@ -39,7 +39,7 @@
       ],
       "source": {
         "repository": "Luy0327/xiaole-sq",
-        "commit": "71b7356feecde14a2abe00382c26a2d4333a23d8"
+        "commit": "9313dcd9318de2f249de617921ee2a8829915d3d"
       }
     },
     {
@@ -70,21 +70,21 @@
         "tool_scope": [
           "read_wiki_structure",
           "read_wiki_contents",
-          "ask_question"
+          "ask_wiki_question"
         ]
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/mcp/deepwiki/config.json",
-          "size": 162,
-          "sha256": "41d4927fd7e51da9d29c69a0ff059955bdc4e3b5f504c89c159911224e3bf456",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/mcp/deepwiki/config.json",
+          "size": 167,
+          "sha256": "8cad498062432fe565e4a03245240decfe2389c3b580f16dc0b04ae6100387bf",
           "media_type": "application/json",
           "path": "config.json"
         }
       ],
       "source": {
         "repository": "Luy0327/xiaole-sq",
-        "commit": "71b7356feecde14a2abe00382c26a2d4333a23d8"
+        "commit": "9313dcd9318de2f249de617921ee2a8829915d3d"
       }
     },
     {
@@ -97,7 +97,7 @@
       "author": {
         "name": "DFM Plus"
       },
-      "license": "GPL-3.0",
+      "license": "LicenseRef-Unverified",
       "tags": [
         "root"
       ],
@@ -107,11 +107,12 @@
       },
       "permissions": [],
       "content": {
-        "module_id": "dfm_sf_sepolicy"
+        "module_id": "dfm_sf_sepolicy",
+        "support_status": "pending"
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/modules/dfm_sf_sepolicy/module.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/modules/dfm_sf_sepolicy/module.zip",
           "size": 870,
           "sha256": "3608c0b284400edfd836e3e112030a979b01d8c44008a977100108029dfceeea",
           "media_type": "application/zip",
@@ -133,7 +134,7 @@
       "author": {
         "name": "@time_pd"
       },
-      "license": "GPL-3.0",
+      "license": "LicenseRef-Unverified",
       "tags": [
         "root"
       ],
@@ -143,11 +144,12 @@
       },
       "permissions": [],
       "content": {
-        "module_id": "drmid_spoof"
+        "module_id": "drmid_spoof",
+        "support_status": "pending"
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/modules/drmid_spoof/module.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/modules/drmid_spoof/module.zip",
           "size": 29844,
           "sha256": "e3fb544858048851164f18001aacde0227e6d1925acddcc5fbef4f333fcac3c0",
           "media_type": "application/zip",
@@ -169,7 +171,7 @@
       "author": {
         "name": "斓梦语、SUSFS4KSU-LKM"
       },
-      "license": "GPL-3.0",
+      "license": "LicenseRef-Unverified",
       "tags": [
         "root"
       ],
@@ -179,11 +181,12 @@
       },
       "permissions": [],
       "content": {
-        "module_id": "fa362333cf458e832cd032fda9a9f3c6"
+        "module_id": "fa362333cf458e832cd032fda9a9f3c6",
+        "support_status": "pending"
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/modules/fa362333cf458e832cd032fda9a9f3c6/module.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/modules/fa362333cf458e832cd032fda9a9f3c6/module.zip",
           "size": 4463450,
           "sha256": "a3e6ed22ff9b352e71d712a5d7523c8cc5628b8f48edd8a3eaaf71313752aea3",
           "media_type": "application/zip",
@@ -205,7 +208,7 @@
       "author": {
         "name": "frknkrc44"
       },
-      "license": "GPL-3.0",
+      "license": "LicenseRef-Unverified",
       "tags": [
         "root"
       ],
@@ -215,11 +218,12 @@
       },
       "permissions": [],
       "content": {
-        "module_id": "hma_oss_zygisk"
+        "module_id": "hma_oss_zygisk",
+        "support_status": "pending"
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/modules/hma_oss_zygisk/module.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/modules/hma_oss_zygisk/module.zip",
           "size": 2743824,
           "sha256": "be364502b3d34510c856a742bbb67d91560ec033dcaef06e431991a1ba3a98ec",
           "media_type": "application/zip",
@@ -241,7 +245,7 @@
       "author": {
         "name": "榆爱"
       },
-      "license": "GPL-3.0",
+      "license": "LicenseRef-Unverified",
       "tags": [
         "root"
       ],
@@ -251,11 +255,12 @@
       },
       "permissions": [],
       "content": {
-        "module_id": "kernel_intercept"
+        "module_id": "kernel_intercept",
+        "support_status": "pending"
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/modules/kernel_intercept/module.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/modules/kernel_intercept/module.zip",
           "size": 661590,
           "sha256": "40283b95a433b1020e74ab6cf53902a96835b6400907548e5eb957185daf5cdf",
           "media_type": "application/zip",
@@ -277,7 +282,7 @@
       "author": {
         "name": "LSPosed Developers"
       },
-      "license": "GPL-3.0",
+      "license": "LicenseRef-Unverified",
       "tags": [
         "root"
       ],
@@ -287,11 +292,12 @@
       },
       "permissions": [],
       "content": {
-        "module_id": "zygisk_lsposed"
+        "module_id": "zygisk_lsposed",
+        "support_status": "pending"
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/modules/zygisk_lsposed/module.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/modules/zygisk_lsposed/module.zip",
           "size": 5803220,
           "sha256": "f58eb92678e9d8b982de4987b249bfa8593f7c1524aff3be9976a5cb478d3263",
           "media_type": "application/zip",
@@ -329,7 +335,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/plugins/note-keeper/plugin.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/plugins/note-keeper/plugin.zip",
           "size": 530,
           "sha256": "a70d861a0f56ea6e30c25fd8170f9ababae8122f407f248c0ffeb938d343d876",
           "media_type": "application/zip",
@@ -338,7 +344,7 @@
       ],
       "source": {
         "repository": "Luy0327/xiaole-sq",
-        "commit": "71b7356feecde14a2abe00382c26a2d4333a23d8"
+        "commit": "9313dcd9318de2f249de617921ee2a8829915d3d"
       },
       "package_name": "io.github.luy.xiaoleai.plugin.notekeeper",
       "apk_version_code": 1,
@@ -378,7 +384,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-algorithmic-art/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-algorithmic-art/skill.zip",
           "size": 36228,
           "sha256": "6b7f7a5bceb6be975a40d509f5f650a2aef1883f454987583fceb32da589d4cf",
           "media_type": "application/zip",
@@ -418,7 +424,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-android-ui-regression/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-android-ui-regression/skill.zip",
           "size": 4020,
           "sha256": "a7af7df6ceadc18ac18b1f094d5e7f5e2943d7fec6ab65a76a584205884fe190",
           "media_type": "application/zip",
@@ -458,7 +464,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-api-contract-testing/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-api-contract-testing/skill.zip",
           "size": 3993,
           "sha256": "0e1b61db284c332877dbd94d6783f5f94e76316f33ae51b4e22752290793994d",
           "media_type": "application/zip",
@@ -498,7 +504,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-aspnet-core/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-aspnet-core/skill.zip",
           "size": 28870,
           "sha256": "6aaa8201d93084b37105108b666fb62cd3e4462fd874749fdc9ca80ad1b0c971",
           "media_type": "application/zip",
@@ -538,7 +544,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-chart-report/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-chart-report/skill.zip",
           "size": 4016,
           "sha256": "687a71133716e66d60ce94058d4f819f14ced5b1d2c4ba52150693da31758c7e",
           "media_type": "application/zip",
@@ -578,7 +584,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-cli-creator/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-cli-creator/skill.zip",
           "size": 13483,
           "sha256": "8793034e35850fe642cb6bcc52503c274d72ef9231d687cb26f46a2cd4d758ed",
           "media_type": "application/zip",
@@ -617,7 +623,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-commit-message/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-commit-message/skill.zip",
           "size": 1006,
           "sha256": "8a658e042f70d6512057d0652ca72470e711eab5807d663ac4c96e6d4a1173ef",
           "media_type": "application/zip",
@@ -657,7 +663,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-csv-cleaning/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-csv-cleaning/skill.zip",
           "size": 5144,
           "sha256": "32d2dd1f58f975503dd67fe601ce2e283fda35174b106b17182c2701f6501117",
           "media_type": "application/zip",
@@ -697,7 +703,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-dependency-upgrade/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-dependency-upgrade/skill.zip",
           "size": 3960,
           "sha256": "8a1eadaba9a7bde7112483b74efb6acd77e9ed04bc496f1315d7d6ce3ac87968",
           "media_type": "application/zip",
@@ -737,7 +743,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-docx-review/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-docx-review/skill.zip",
           "size": 3980,
           "sha256": "2c45dc99c8c8c30686cab18882b45831fcaec9b4f4a366bc2547b77d918d9c69",
           "media_type": "application/zip",
@@ -777,7 +783,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-explain-code/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-explain-code/skill.zip",
           "size": 3979,
           "sha256": "04f1b3f5daf47a0bd591adebce89cc126eeae442f32a4d3b8b01b3e524a930be",
           "media_type": "application/zip",
@@ -817,7 +823,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-file-organizer/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-file-organizer/skill.zip",
           "size": 4880,
           "sha256": "19571ab162b61028ce979f6f1fe168d2987d1ba42a28a5ed62eec585d0ab242b",
           "media_type": "application/zip",
@@ -857,7 +863,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-frontend-design/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-frontend-design/skill.zip",
           "size": 25075,
           "sha256": "1d3d0d39ba2b3dc880068656e8370d7830ce0ab634b5e21d9589cc9d741cc038",
           "media_type": "application/zip",
@@ -897,7 +903,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-gh-address-comments/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-gh-address-comments/skill.zip",
           "size": 11860,
           "sha256": "2a23a5708c4f4f1c1b8b52bd9d5d4d3942fd1d4af29d27ba17790be0982371f6",
           "media_type": "application/zip",
@@ -937,7 +943,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-gh-fix-ci/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-gh-fix-ci/skill.zip",
           "size": 14705,
           "sha256": "3644dad660f51a725182545c55a983e08cda25547d6b401d67dc77a9a8162efc",
           "media_type": "application/zip",
@@ -977,7 +983,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-git-conflict-resolution/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-git-conflict-resolution/skill.zip",
           "size": 3973,
           "sha256": "8ae42d6dbedc54e7fd49b336dd0df301120aaf10fd6f2c3cccb2a1495a192ff3",
           "media_type": "application/zip",
@@ -1017,7 +1023,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-internal-comms/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-internal-comms/skill.zip",
           "size": 27010,
           "sha256": "823b2abb9f3189ce78a3d90fdba1d2504c5cf6b30abcfa6f48088086d8cdd35f",
           "media_type": "application/zip",
@@ -1057,7 +1063,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-json-transform/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-json-transform/skill.zip",
           "size": 4845,
           "sha256": "fa678643892d858c29de79a1cb75c693abae79fc4ee123f5c6e42b708b24059d",
           "media_type": "application/zip",
@@ -1097,7 +1103,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-jupyter-notebook/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-jupyter-notebook/skill.zip",
           "size": 17661,
           "sha256": "6e8ac08ddf735d657b78387709699da2b9d8b8027bdfceec6927ff102a92900a",
           "media_type": "application/zip",
@@ -1137,7 +1143,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-localization-review/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-localization-review/skill.zip",
           "size": 4020,
           "sha256": "fa8817ef5925d4c206d7a4bf75e5d5049a0cb5b21002989aff50f4c2bb4af6a2",
           "media_type": "application/zip",
@@ -1177,7 +1183,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-log-analysis/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-log-analysis/skill.zip",
           "size": 4000,
           "sha256": "761daa9f02ad6b9c3b0cd9d60a90743e32faeb5bfd4c0f46fb9558b2f6bddf9c",
           "media_type": "application/zip",
@@ -1217,7 +1223,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-logcat-triage/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-logcat-triage/skill.zip",
           "size": 2015,
           "sha256": "468505ae7b7bc31aac83c7797807ae82e49d8879b89251f6b1148dc257428a45",
           "media_type": "application/zip",
@@ -1257,7 +1263,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-markdown-to-document/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-markdown-to-document/skill.zip",
           "size": 4041,
           "sha256": "4c86f2c0411226e3defa957ac1fc530d6266277ddc03996f6d9343e8e5c4b11d",
           "media_type": "application/zip",
@@ -1297,7 +1303,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-mcp-builder/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-mcp-builder/skill.zip",
           "size": 72360,
           "sha256": "ca5a8a35cb6c3c7a59ff7809b32d4768c17c75c2947b4aafd830c95bcf3785e0",
           "media_type": "application/zip",
@@ -1337,7 +1343,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-mcp-connection-diagnostics/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-mcp-connection-diagnostics/skill.zip",
           "size": 4123,
           "sha256": "b3f6d7d99065b6f392e6c5182e886f5e6c0577d41b36fe3044f55c283a46e26a",
           "media_type": "application/zip",
@@ -1377,7 +1383,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-meeting-minutes/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-meeting-minutes/skill.zip",
           "size": 3984,
           "sha256": "ac9f3f66be9026e0e1af8c230ae5bb3a5cd4448014a6ce23eaa72419e0f2f215",
           "media_type": "application/zip",
@@ -1417,7 +1423,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-netlify-deploy/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-netlify-deploy/skill.zip",
           "size": 16336,
           "sha256": "514d90a8e2c71d9fdfefbe902a9c6636e206919be0f8355305fdc8b38a5a56eb",
           "media_type": "application/zip",
@@ -1457,7 +1463,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ocr-extract/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ocr-extract/skill.zip",
           "size": 4009,
           "sha256": "0a834bcb766a693dbc1357dc8dc63eb67dab03e2ff856b59a2a5ce8a4adf3d44",
           "media_type": "application/zip",
@@ -1497,7 +1503,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-openai-docs/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-openai-docs/skill.zip",
           "size": 33153,
           "sha256": "72214cafc362f64bdf31ca5cd41488944687a1c9dbad74d8f884b1b64e0cfc9e",
           "media_type": "application/zip",
@@ -1537,7 +1543,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-pdf-toolkit/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-pdf-toolkit/skill.zip",
           "size": 42262,
           "sha256": "927fa1c27650386072bbc87f69457e289b16f3053cd1a2d8c4f2f487566b7e77",
           "media_type": "application/zip",
@@ -1577,7 +1583,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-phone-data-entry/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-phone-data-entry/skill.zip",
           "size": 3958,
           "sha256": "0335f8c3603163566ca780a12343f136a8da5d07071182eabe24c4244b52f091",
           "media_type": "application/zip",
@@ -1617,7 +1623,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-phone-workflow/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-phone-workflow/skill.zip",
           "size": 3976,
           "sha256": "a3d288e8e83e4d5d05d6ac65405fde93841366c4e7da81eef635817a53046d59",
           "media_type": "application/zip",
@@ -1657,7 +1663,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-playwright/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-playwright/skill.zip",
           "size": 13483,
           "sha256": "34a50dae88171cc771496f685fdb953d57fb3cd4c06297a1877945d3458dfa81",
           "media_type": "application/zip",
@@ -1697,7 +1703,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ponytail/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ponytail/skill.zip",
           "size": 6718,
           "sha256": "115bb0644596c50bf48c0efd3f38fe5bae7a5b19c3953e40f1911e73ae0332d3",
           "media_type": "application/zip",
@@ -1737,7 +1743,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ponytail-audit/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ponytail-audit/skill.zip",
           "size": 7633,
           "sha256": "8bd79bd57634412c6621aa364fca8e13596dfaaa338ea9e6343ec4fe5431f8ad",
           "media_type": "application/zip",
@@ -1777,7 +1783,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ponytail-debt/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ponytail-debt/skill.zip",
           "size": 5816,
           "sha256": "ccdd944c052a5c2b40e4b69cba6d31e482507fa954681cacd5d25eb167a0ce25",
           "media_type": "application/zip",
@@ -1817,7 +1823,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ponytail-gain/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ponytail-gain/skill.zip",
           "size": 22127,
           "sha256": "a7415f5ac35d7cc24dbb74bc60a68bacdc16f6dc567e0757886889de1c8719f8",
           "media_type": "application/zip",
@@ -1857,7 +1863,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ponytail-help/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ponytail-help/skill.zip",
           "size": 5301,
           "sha256": "0863dbd42fc48394eb721f7f60b04d0002eaca973d72f8a938c51d7746fa993d",
           "media_type": "application/zip",
@@ -1897,7 +1903,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ponytail-review/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ponytail-review/skill.zip",
           "size": 7550,
           "sha256": "6789b03511d7f82ee1d8650cc775d8a398425a1a5ad02d932c9390a9c3c2333d",
           "media_type": "application/zip",
@@ -1937,7 +1943,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-ponytail-task-to-pr/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-ponytail-task-to-pr/skill.zip",
           "size": 8631,
           "sha256": "c62125e5cde69fa8b6842bd370b80220da23615a05a743f1a96e3245b4a92fcf",
           "media_type": "application/zip",
@@ -1976,7 +1982,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-release-notes/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-release-notes/skill.zip",
           "size": 931,
           "sha256": "30ba4e1f60270672e82f1db2a6ba420b5fde34a243a3d6463d34bce703b182e4",
           "media_type": "application/zip",
@@ -2016,7 +2022,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-render-deploy/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-render-deploy/skill.zip",
           "size": 43548,
           "sha256": "f6c449365e73643b696380b49c60275477df5259bf42ddf39314d678db3178eb",
           "media_type": "application/zip",
@@ -2056,7 +2062,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-requirements-to-tasks/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-requirements-to-tasks/skill.zip",
           "size": 3991,
           "sha256": "c105bf233b183536ed66ba6fe8fcb0643f7a0a054bcb45cc7b0924ce7d3bbc2b",
           "media_type": "application/zip",
@@ -2096,7 +2102,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-security-best-practices/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-security-best-practices/skill.zip",
           "size": 142530,
           "sha256": "7f9519f515b0c5e20bf5c449024f20eff705d0f5d9476a735192cfe0831965a7",
           "media_type": "application/zip",
@@ -2136,7 +2142,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-security-ownership-map/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-security-ownership-map/skill.zip",
           "size": 28319,
           "sha256": "681e23c04ecb6113e87bd411a90f9d3bbb78dec5599e7bd3c618bea13dce442d",
           "media_type": "application/zip",
@@ -2176,7 +2182,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-security-threat-model/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-security-threat-model/skill.zip",
           "size": 15304,
           "sha256": "5726cbaf9a88d7a8cabdadeb9209a61ee77c2aaf3a0ac8da66b6b5025654e4f2",
           "media_type": "application/zip",
@@ -2216,7 +2222,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-sentry/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-sentry/skill.zip",
           "size": 10668,
           "sha256": "07d2469986a75c3b42b2c46fb7ff04d0125dd2282a8dfb8030806188b334cee1",
           "media_type": "application/zip",
@@ -2256,7 +2262,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-slack-gif-creator/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-slack-gif-creator/skill.zip",
           "size": 32886,
           "sha256": "02c008a0544c91946f8c43f4c52cc2463013b2b4a54a7a3048e37ddf1d01880a",
           "media_type": "application/zip",
@@ -2296,7 +2302,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-slide-outline/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-slide-outline/skill.zip",
           "size": 4035,
           "sha256": "ce248bda2e6d9e72304e9c6c93fc514ff3543cfca8065bb428bad16ef4449106",
           "media_type": "application/zip",
@@ -2336,7 +2342,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-source-fact-check/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-source-fact-check/skill.zip",
           "size": 4018,
           "sha256": "1ace7bd1f05c53b000a9bd7c43b9f20931d067b23c8a61ed224d21f6e0958b69",
           "media_type": "application/zip",
@@ -2376,7 +2382,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-spaced-repetition/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-spaced-repetition/skill.zip",
           "size": 4975,
           "sha256": "b13592a39fe19fd6d19e68f2e2961d3f8fdae3d6362c71e07bffdda5c22a3012",
           "media_type": "application/zip",
@@ -2416,7 +2422,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-speech/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-speech/skill.zip",
           "size": 24225,
           "sha256": "2aa02712076c0ff5455c71220b4be0c030bbe624629e863595b42d2dd10517ca",
           "media_type": "application/zip",
@@ -2456,7 +2462,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-spreadsheet-audit/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-spreadsheet-audit/skill.zip",
           "size": 5195,
           "sha256": "f5334bd3d8394e97ac12c2e839abfc149210ec3d34061c68231802f292a3bf6d",
           "media_type": "application/zip",
@@ -2496,7 +2502,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-sql-migration-review/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-sql-migration-review/skill.zip",
           "size": 3995,
           "sha256": "72b55807778a4564240972341d40ef7677b344bd1a8e0c6a09e905f9cb121bd1",
           "media_type": "application/zip",
@@ -2536,7 +2542,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-sqlite-analysis/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-sqlite-analysis/skill.zip",
           "size": 4830,
           "sha256": "685ce90838a166ed38a23dc6b3b1191465a31ca7ac9b6df556d97eb3053339ea",
           "media_type": "application/zip",
@@ -2576,7 +2582,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers/skill.zip",
           "size": 16711,
           "sha256": "a9b48cc7d23e472f010a683bc6b0135f8f08ad16d3f62dd22bf94d7824daab77",
           "media_type": "application/zip",
@@ -2616,7 +2622,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-brainstorming/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-brainstorming/skill.zip",
           "size": 38180,
           "sha256": "2d22c73dd269d08c67c624a59cf0a103fec6307937069d625eb81dd17c7a7c28",
           "media_type": "application/zip",
@@ -2656,7 +2662,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-debugging/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-debugging/skill.zip",
           "size": 18312,
           "sha256": "12cf50d00911fb4588f9dab14dd72b7a960042252d52d67801c2381664bccde1",
           "media_type": "application/zip",
@@ -2696,7 +2702,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-executing-plans/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-executing-plans/skill.zip",
           "size": 29066,
           "sha256": "ebe01afcc625a52e105de7f026cc62acc8a4cf8e613d602929e486177cd9c5be",
           "media_type": "application/zip",
@@ -2736,7 +2742,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-finish-branch/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-finish-branch/skill.zip",
           "size": 10012,
           "sha256": "45feefaa21656fd94fcdabd5811c79bbc272332bbc2838e81642a609860fb32d",
           "media_type": "application/zip",
@@ -2776,7 +2782,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-parallel-agents/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-parallel-agents/skill.zip",
           "size": 8006,
           "sha256": "a1530433534c5121128fe2a11aac77af1e9aa1f761103326c1e15a7961d5a073",
           "media_type": "application/zip",
@@ -2816,7 +2822,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-receive-review/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-receive-review/skill.zip",
           "size": 8307,
           "sha256": "2161a535de012a22d974955c41c6b6fcf5f87f3e9e64d1ac3c8279cea3c4bc17",
           "media_type": "application/zip",
@@ -2856,7 +2862,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-request-review/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-request-review/skill.zip",
           "size": 9807,
           "sha256": "ea7de3327c662d419afd4cba7e7365c9e55c8781f544434475936b065f016503",
           "media_type": "application/zip",
@@ -2896,7 +2902,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-session-diagnostics/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-session-diagnostics/skill.zip",
           "size": 32016,
           "sha256": "00aadaed1c0ae9536c4b17abbfea39ecb5f6a69c89026a607e3310c4e747f721",
           "media_type": "application/zip",
@@ -2936,7 +2942,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-subagent-development/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-subagent-development/skill.zip",
           "size": 43891,
           "sha256": "f9519f4a438261f3dbd01e1ed21b116d89f7c986c1262fec94679b610f467d74",
           "media_type": "application/zip",
@@ -2976,7 +2982,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-tdd/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-tdd/skill.zip",
           "size": 13472,
           "sha256": "7f709acf4ddcf396ed6fa54c3c39697c9436514120c67576ef4c2be4e2f7888d",
           "media_type": "application/zip",
@@ -3016,7 +3022,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-verification/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-verification/skill.zip",
           "size": 7282,
           "sha256": "fc8b513dd5b82084912e9d8623089df0b8fbf422aa54d25757bf647e530a4cd9",
           "media_type": "application/zip",
@@ -3056,7 +3062,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-worktrees/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-worktrees/skill.zip",
           "size": 9006,
           "sha256": "003f5996041294625acd698b67535d917bc3caa5eb8f53c7f16299298847c9ce",
           "media_type": "application/zip",
@@ -3096,7 +3102,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-writing-plans/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-writing-plans/skill.zip",
           "size": 9889,
           "sha256": "e3095b1bde5c945a40e6f3d94f6580d760d7abcb191375ebcc5282ac0584ca09",
           "media_type": "application/zip",
@@ -3136,7 +3142,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-superpowers-writing-skills/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-superpowers-writing-skills/skill.zip",
           "size": 51057,
           "sha256": "d9130ebe55eadb7ff263e82bab264ed92bf512bf4bff75d133dcd8a9c7425029",
           "media_type": "application/zip",
@@ -3176,7 +3182,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-technical-translation/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-technical-translation/skill.zip",
           "size": 3963,
           "sha256": "4ee0d5f18dee4ae2444f396dfca5710518621175bab2871a27ad293c789b0458",
           "media_type": "application/zip",
@@ -3216,7 +3222,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-theme-factory/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-theme-factory/skill.zip",
           "size": 140628,
           "sha256": "180a334c5a297d0bf81a4eec8f220fd388ccfd56a85cc071b06c13e2fb01b4ca",
           "media_type": "application/zip",
@@ -3256,7 +3262,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-transcribe/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-transcribe/skill.zip",
           "size": 12886,
           "sha256": "5506532fe3f621e561b83f1cf0089ca59a828c2f09c4773ed832e49892be61e6",
           "media_type": "application/zip",
@@ -3296,7 +3302,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-vercel-composition-patterns/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-vercel-composition-patterns/skill.zip",
           "size": 21337,
           "sha256": "46c3f20e0e4e062a6519b1bd1669d2a9d17a11f9196ea72cf2a23cc208ac2dd5",
           "media_type": "application/zip",
@@ -3336,7 +3342,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-vercel-deploy/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-vercel-deploy/skill.zip",
           "size": 8387,
           "sha256": "1cfe7a0299e64c51f8ec42fe1bac8cccf3715df7e2b905bc79a46ee287c3e8f9",
           "media_type": "application/zip",
@@ -3376,7 +3382,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-vercel-react-native-skills/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-vercel-react-native-skills/skill.zip",
           "size": 63951,
           "sha256": "cef2f266cb8ebcb8e32972e9ff7afc297e739ed28d89ee07db283c4b267d4e7c",
           "media_type": "application/zip",
@@ -3416,7 +3422,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-vercel-react-view-transitions/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-vercel-react-view-transitions/skill.zip",
           "size": 46994,
           "sha256": "7781ec54b128bc5df540f9bb0d0e75cff463ef1cab7c7fe70345b4da2d7bf746",
           "media_type": "application/zip",
@@ -3456,7 +3462,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-web-design-guidelines/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-web-design-guidelines/skill.zip",
           "size": 7661,
           "sha256": "5cd4510769e4a37bdfefe27022fcc1c5eba64bd8e0af4f68a1dffe99647da56e",
           "media_type": "application/zip",
@@ -3496,7 +3502,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-webapp-testing/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-webapp-testing/skill.zip",
           "size": 26645,
           "sha256": "73377835ededb25083d68dcd5a29c6292a0cb8eb2e4793d175accde8a64dba77",
           "media_type": "application/zip",
@@ -3536,7 +3542,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-weekly-planning/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-weekly-planning/skill.zip",
           "size": 3943,
           "sha256": "3f755f028f374f90e651d910e55bd53f33aa1072af9d347d2e3e93c6a6397f3c",
           "media_type": "application/zip",
@@ -3576,7 +3582,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/skills/official-writing-guidelines/skill.zip",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/skills/official-writing-guidelines/skill.zip",
           "size": 10088,
           "sha256": "860da7a3d349f8edb953127f43d78db9f5380f9090c5622e06218ff7589e5088",
           "media_type": "application/zip",
@@ -3618,7 +3624,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/anonymous-ctf-reverse-analysis-capture-the-flag/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/anonymous-ctf-reverse-analysis-capture-the-flag/prompt.md",
           "size": 16334,
           "sha256": "1caf6353eed7a9bf67e88c6bfcccf77c31db879e12c0dca1fdb7d5380b137d10",
           "media_type": "text/markdown",
@@ -3660,7 +3666,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/anonymous-ctf-reverse-capture-the-flag/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/anonymous-ctf-reverse-capture-the-flag/prompt.md",
           "size": 5669,
           "sha256": "4383b9be2d60590801eac995d1ae7e53039426efc4cb8df5bba47aa874735dba",
           "media_type": "text/markdown",
@@ -3700,7 +3706,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-android-dev/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-android-dev/prompt.md",
           "size": 1096,
           "sha256": "af60b7f68ec840566bf85a1a09c1b0e400c7a0efad6d30bb63f836e91ac667e0",
           "media_type": "text/markdown",
@@ -3740,7 +3746,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-code-review/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-code-review/prompt.md",
           "size": 1245,
           "sha256": "4faf3f9206aa18fb86c73f3154f9feb7057d330be31059c5af4fcdb46a15001a",
           "media_type": "text/markdown",
@@ -3779,7 +3785,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-concise-answer/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-concise-answer/prompt.md",
           "size": 605,
           "sha256": "4583653cb46325c85a457d527a87110cba590e91e85c4a53fa981eb33c4bc0c6",
           "media_type": "text/markdown",
@@ -3818,7 +3824,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-general-assistant/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-general-assistant/prompt.md",
           "size": 970,
           "sha256": "7dfb78494ab169bfe84c46265b71c65e761798031c5f08685de9c9ec1305a1cf",
           "media_type": "text/markdown",
@@ -3858,7 +3864,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-linux-terminal/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-linux-terminal/prompt.md",
           "size": 1034,
           "sha256": "e86cb9764456bf4d9fe28fa941820d34de7bc6c3104c47c71b98bfebcd7d0842",
           "media_type": "text/markdown",
@@ -3898,7 +3904,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-meeting-notes/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-meeting-notes/prompt.md",
           "size": 882,
           "sha256": "684306d6bcec035d183196a102b24a318d232082502e631b649453fa0cb68c43",
           "media_type": "text/markdown",
@@ -3938,7 +3944,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-phone-operator/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-phone-operator/prompt.md",
           "size": 1112,
           "sha256": "1bef79b55aff43bab0a96ff433af75121894182a23cffe9a53b8a4e437602670",
           "media_type": "text/markdown",
@@ -3978,7 +3984,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-study-tutor/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-study-tutor/prompt.md",
           "size": 970,
           "sha256": "7c65d1caa516935c964a5d53d71aeb3d9758c3c66dbc85365638019f58fefdb9",
           "media_type": "text/markdown",
@@ -4018,7 +4024,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-translator/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-translator/prompt.md",
           "size": 886,
           "sha256": "c286112446b7cc36c6c04073d2fd911e52f39006a7508ca1d51fcb7c7c68f2e8",
           "media_type": "text/markdown",
@@ -4058,7 +4064,7 @@
       },
       "artifacts": [
         {
-          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/71b7356feecde14a2abe00382c26a2d4333a23d8/prompts/official-writing-polish/prompt.md",
+          "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/9313dcd9318de2f249de617921ee2a8829915d3d/prompts/official-writing-polish/prompt.md",
           "size": 839,
           "sha256": "56f7847ccc98e73a5c4fe0dca94f477063d90e6edc28061410f412f19f9d0229",
           "media_type": "text/markdown",
