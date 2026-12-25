@@ -52,7 +52,9 @@ jobs:
         run: python scripts/build_index.py --commit "${GITHUB_SHA}" --output catalog/index.json
       - name: Commit generated index
         run: |
-          if git diff --quiet -- catalog/index.json; then
+          if git status --porcelain -- catalog/index.json | grep -q .; then
+            : # index changed or newly generated
+          else
             echo "Catalog index is unchanged."
             exit 0
           fi
