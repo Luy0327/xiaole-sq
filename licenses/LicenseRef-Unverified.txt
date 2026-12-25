@@ -1,0 +1,4 @@
+License not verified
+
+The upstream package does not include a license text or a confirmed license identifier.
+See the item's summary and source repository for provenance.

@@ -26,14 +26,14 @@
     "tool_scope": [
       "read_wiki_structure",
       "read_wiki_contents",
-      "ask_question"
+      "ask_wiki_question"
     ]
   },
   "artifacts": [
     {
       "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/mcp/deepwiki/config.json",
-      "size": 162,
-      "sha256": "41d4927fd7e51da9d29c69a0ff059955bdc4e3b5f504c89c159911224e3bf456",
+      "size": 167,
+      "sha256": "8cad498062432fe565e4a03245240decfe2389c3b580f16dc0b04ae6100387bf",
       "media_type": "application/json",
       "path": "config.json"
     }

@@ -8,7 +8,7 @@
   "author": {
     "name": "frknkrc44"
   },
-  "license": "GPL-3.0",
+  "license": "LicenseRef-Unverified",
   "tags": [
     "root"
   ],
@@ -18,7 +18,8 @@
   },
   "permissions": [],
   "content": {
-    "module_id": "hma_oss_zygisk"
+    "module_id": "hma_oss_zygisk",
+    "support_status": "pending"
   },
   "artifacts": [
     {

@@ -8,7 +8,7 @@
   "author": {
     "name": "榆爱"
   },
-  "license": "GPL-3.0",
+  "license": "LicenseRef-Unverified",
   "tags": [
     "root"
   ],
@@ -18,7 +18,8 @@
   },
   "permissions": [],
   "content": {
-    "module_id": "kernel_intercept"
+    "module_id": "kernel_intercept",
+    "support_status": "pending"
   },
   "artifacts": [
     {

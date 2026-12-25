@@ -8,7 +8,7 @@
   "author": {
     "name": "斓梦语、SUSFS4KSU-LKM"
   },
-  "license": "GPL-3.0",
+  "license": "LicenseRef-Unverified",
   "tags": [
     "root"
   ],
@@ -18,7 +18,8 @@
   },
   "permissions": [],
   "content": {
-    "module_id": "fa362333cf458e832cd032fda9a9f3c6"
+    "module_id": "fa362333cf458e832cd032fda9a9f3c6",
+    "support_status": "pending"
   },
   "artifacts": [
     {
