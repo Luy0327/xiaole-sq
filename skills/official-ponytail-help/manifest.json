@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-ponytail-help",
+  "kind": "skill",
+  "title": "Ponytail · 套件使用说明",
+  "summary": "Ponytail：查看 Maple Code 中 Ponytail 的等级、七个子 Skill 与直接引用方式，不安装桌面插件界面。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Ponytail",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "ponytail-help",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-ponytail-help/skill.zip",
+      "size": 5301,
+      "sha256": "0863dbd42fc48394eb721f7f60b04d0002eaca973d72f8a938c51d7746fa993d",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

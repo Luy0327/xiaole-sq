@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-vercel-react-native-skills",
+  "kind": "skill",
+  "title": "React Native 与 Expo 优化",
+  "summary": "参考随包规则优化 React Native 或 Expo 应用的列表、动画、渲染和原生交互。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "ReactNative",
+    "Expo",
+    "性能"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "vercel-react-native-skills",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-vercel-react-native-skills/skill.zip",
+      "size": 63951,
+      "sha256": "cef2f266cb8ebcb8e32972e9ff7afc297e739ed28d89ee07db283c4b267d4e7c",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

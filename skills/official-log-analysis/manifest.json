@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-log-analysis",
+  "kind": "skill",
+  "title": "结构化日志关联分析",
+  "summary": "关联结构化日志、请求 ID、时间线与部署版本，定位故障最早异常点并给出最小验证步骤。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "日志",
+    "Trace",
+    "故障定位"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "log-analysis",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-log-analysis/skill.zip",
+      "size": 4000,
+      "sha256": "761daa9f02ad6b9c3b0cd9d60a90743e32faeb5bfd4c0f46fb9558b2f6bddf9c",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

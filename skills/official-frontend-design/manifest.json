@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-frontend-design",
+  "kind": "skill",
+  "title": "前端视觉设计",
+  "summary": "设计和实现有明确视觉方向的网页与组件；适用于新界面、视觉重做及响应式布局，不替换项目既有组件约束。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "前端",
+    "UI",
+    "设计"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "frontend-design",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-frontend-design/skill.zip",
+      "size": 25075,
+      "sha256": "1d3d0d39ba2b3dc880068656e8370d7830ce0ab634b5e21d9589cc9d741cc038",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

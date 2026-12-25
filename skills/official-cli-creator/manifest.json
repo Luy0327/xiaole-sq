@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-cli-creator",
+  "kind": "skill",
+  "title": "命令行工具开发",
+  "summary": "把 API、SDK 或脚本做成可组合的命令行工具，设计稳定 JSON、鉴权、分页、错误码和可测试的读写命令。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "CLI",
+    "API",
+    "自动化"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "cli-creator",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-cli-creator/skill.zip",
+      "size": 13483,
+      "sha256": "8793034e35850fe642cb6bcc52503c274d72ef9231d687cb26f46a2cd4d758ed",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

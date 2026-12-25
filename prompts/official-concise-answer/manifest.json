@@ -1,0 +1,39 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-concise-answer",
+  "kind": "system_prompt",
+  "title": "简洁直答",
+  "summary": "只给答案本身，不寒暄、不复述问题、不加总结，适合快速查询和在手机上阅读。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "简洁",
+    "快速"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "general",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-concise-answer/prompt.md",
+      "size": 605,
+      "sha256": "4583653cb46325c85a457d527a87110cba590e91e85c4a53fa981eb33c4bc0c6",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-netlify-deploy",
+  "kind": "skill",
+  "title": "Netlify 项目部署",
+  "summary": "检查构建配置并通过 Netlify CLI 部署网站，区分预览与正式发布，返回真实部署地址和日志。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "Netlify",
+    "部署",
+    "Web"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "netlify-deploy",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-netlify-deploy/skill.zip",
+      "size": 16336,
+      "sha256": "514d90a8e2c71d9fdfefbe902a9c6636e206919be0f8355305fdc8b38a5a56eb",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

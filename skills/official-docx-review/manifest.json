@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-docx-review",
+  "kind": "skill",
+  "title": "Word 文档结构与交付检查",
+  "summary": "检查现有 Word 文档的标题结构、目录、表格、批注和修订痕迹，输出具体修改清单并验证交付副本。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "DOCX",
+    "文档检查",
+    "排版"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "docx-review",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-docx-review/skill.zip",
+      "size": 3980,
+      "sha256": "2c45dc99c8c8c30686cab18882b45831fcaec9b4f4a366bc2547b77d918d9c69",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

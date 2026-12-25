@@ -1,0 +1,39 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-release-notes",
+  "kind": "skill",
+  "title": "版本更新说明",
+  "summary": "把提交记录、合并请求列表或改动说明整理成面向用户的版本更新说明。用户要求写更新日志、发版说明、changelog 时使用。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "发版",
+    "更新日志"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "release-notes",
+    "scenario": "writing"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-release-notes/skill.zip",
+      "size": 931,
+      "sha256": "30ba4e1f60270672e82f1db2a6ba420b5fde34a243a3d6463d34bce703b182e4",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

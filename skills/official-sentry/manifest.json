@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-sentry",
+  "kind": "skill",
+  "title": "Sentry 错误事件分析",
+  "summary": "通过随包只读 API 脚本查看 Sentry Issue、事件和近期错误，关联堆栈与版本，输出真实诊断依据。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "Sentry",
+    "错误",
+    "监控"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "sentry",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-sentry/skill.zip",
+      "size": 10668,
+      "sha256": "07d2469986a75c3b42b2c46fb7ff04d0125dd2282a8dfb8030806188b334cee1",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-ponytail-review",
+  "kind": "skill",
+  "title": "Ponytail · 变更代码评审",
+  "summary": "Ponytail：评审真实差异及受影响调用方，按正确性、边界、测试、性能和精简机会排序问题。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Ponytail",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "ponytail-review",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-ponytail-review/skill.zip",
+      "size": 7550,
+      "sha256": "6789b03511d7f82ee1d8650cc775d8a398425a1a5ad02d932c9390a9c3c2333d",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

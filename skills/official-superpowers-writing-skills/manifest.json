@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-superpowers-writing-skills",
+  "kind": "skill",
+  "title": "Superpowers · 编写与验证 Skill",
+  "summary": "Superpowers：以行为场景、基线与复测改进 Skill 的触发描述、步骤和参考资料，而不是仅检查文档格式。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Superpowers",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "superpowers-writing-skills",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-superpowers-writing-skills/skill.zip",
+      "size": 51057,
+      "sha256": "d9130ebe55eadb7ff263e82bab264ed92bf512bf4bff75d133dcd8a9c7425029",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

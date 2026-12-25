@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-phone-workflow",
+  "kind": "skill",
+  "title": "手机多步骤任务编排",
+  "summary": "使用当前可用的手机工具或 GUI 完成多步骤操作，逐步观察真实状态并避免重复执行。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "手机操控",
+    "自动化",
+    "状态验证"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "phone-workflow",
+    "scenario": "phone"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-phone-workflow/skill.zip",
+      "size": 3976,
+      "sha256": "a3d288e8e83e4d5d05d6ac65405fde93841366c4e7da81eef635817a53046d59",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

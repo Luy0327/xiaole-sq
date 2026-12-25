@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-dependency-upgrade",
+  "kind": "skill",
+  "title": "依赖升级与兼容性核对",
+  "summary": "根据项目清单、锁文件和官方迁移说明做范围明确的依赖升级，核对 API、运行时与构建变化。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "依赖",
+    "升级",
+    "兼容性"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "dependency-upgrade",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-dependency-upgrade/skill.zip",
+      "size": 3960,
+      "sha256": "8a1eadaba9a7bde7112483b74efb6acd77e9ed04bc496f1315d7d6ce3ac87968",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

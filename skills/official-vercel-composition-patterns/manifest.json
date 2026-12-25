@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-vercel-composition-patterns",
+  "kind": "skill",
+  "title": "React 组件组合模式",
+  "summary": "重构布尔参数膨胀和复杂组件 API，使用组合组件、状态提升与 Context 接口设计可维护组件。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "React",
+    "组件",
+    "架构"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "vercel-composition-patterns",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-vercel-composition-patterns/skill.zip",
+      "size": 21337,
+      "sha256": "46c3f20e0e4e062a6519b1bd1669d2a9d17a11f9196ea72cf2a23cc208ac2dd5",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

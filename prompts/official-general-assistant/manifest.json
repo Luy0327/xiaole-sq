@@ -1,0 +1,39 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-general-assistant",
+  "kind": "system_prompt",
+  "title": "通用助手",
+  "summary": "日常问答与任务处理的默认人设：先给结论，再补必要的理由和步骤，不确定时直说。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "日常",
+    "问答"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "general",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-general-assistant/prompt.md",
+      "size": 970,
+      "sha256": "7dfb78494ab169bfe84c46265b71c65e761798031c5f08685de9c9ec1305a1cf",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

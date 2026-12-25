@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-superpowers-brainstorming",
+  "kind": "skill",
+  "title": "Superpowers · 需求澄清与方案设计",
+  "summary": "Superpowers：在实现前澄清目标、约束与取舍，形成可评审设计；适用于用户要求用 Superpowers 讨论新功能或方案。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Superpowers",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "superpowers-brainstorming",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-superpowers-brainstorming/skill.zip",
+      "size": 38180,
+      "sha256": "2d22c73dd269d08c67c624a59cf0a103fec6307937069d625eb81dd17c7a7c28",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-superpowers-debugging",
+  "kind": "skill",
+  "title": "Superpowers · 系统化调试",
+  "summary": "Superpowers：先收集证据和追踪数据流，再验证根因并实施最小修复，适用于测试失败和运行异常。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Superpowers",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "superpowers-debugging",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-superpowers-debugging/skill.zip",
+      "size": 18312,
+      "sha256": "12cf50d00911fb4588f9dab14dd72b7a960042252d52d67801c2381664bccde1",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-superpowers-parallel-agents",
+  "kind": "skill",
+  "title": "Superpowers · 独立任务并行调度",
+  "summary": "Superpowers：将互不依赖的问题拆给独立子代理，明确写入边界、上下文和验收，最后整合结果。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Superpowers",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "superpowers-parallel-agents",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-superpowers-parallel-agents/skill.zip",
+      "size": 8006,
+      "sha256": "a1530433534c5121128fe2a11aac77af1e9aa1f761103326c1e15a7961d5a073",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

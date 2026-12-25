@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-technical-translation",
+  "kind": "skill",
+  "title": "技术文档精准翻译",
+  "summary": "翻译技术文档、说明和开发者内容，统一术语并保留代码、占位符、链接和结构。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "翻译",
+    "技术文档",
+    "术语"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "technical-translation",
+    "scenario": "translation"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-technical-translation/skill.zip",
+      "size": 3963,
+      "sha256": "4ee0d5f18dee4ae2444f396dfca5710518621175bab2871a27ad293c789b0458",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

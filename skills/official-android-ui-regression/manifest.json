@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-android-ui-regression",
+  "kind": "skill",
+  "title": "Android 界面回归验收",
+  "summary": "在真实设备或模拟器按验收条件检查 Android 界面、键盘、焦点、旋转与状态反馈，并保存复现证据。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "Android",
+    "UI",
+    "回归测试"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "android-ui-regression",
+    "scenario": "phone"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-android-ui-regression/skill.zip",
+      "size": 4020,
+      "sha256": "a7af7df6ceadc18ac18b1f094d5e7f5e2943d7fec6ab65a76a584205884fe190",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

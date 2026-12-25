@@ -1,0 +1,36 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "kernel_intercept",
+  "kind": "module",
+  "title": "内核拦截",
+  "summary": "【本地版·无卡密·无守护校验】内核级拦截设备标记目录，采用inode_permission hook（LSM之前，更底层），返回ENOENT更隐蔽。新增smaps隐藏、自动识别设备平台、隐藏状态可视化、日志过滤、深色模式、一键诊断。支持自定义目录和目标应用，实时显示拦截日志。",
+  "version": "2.1.1",
+  "author": {
+    "name": "榆爱"
+  },
+  "license": "GPL-3.0",
+  "tags": [
+    "root"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33
+  },
+  "permissions": [],
+  "content": {
+    "module_id": "kernel_intercept"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/modules/kernel_intercept/module.zip",
+      "size": 661590,
+      "sha256": "40283b95a433b1020e74ab6cf53902a96835b6400907548e5eb957185daf5cdf",
+      "media_type": "application/zip",
+      "path": "module.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/maplesu-module-market",
+    "commit": "fc06a2a49cde341cf376cbd9f26dd46f7ce34b4d"
+  }
+}

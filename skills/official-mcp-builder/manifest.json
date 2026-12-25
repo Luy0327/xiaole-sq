@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-mcp-builder",
+  "kind": "skill",
+  "title": "MCP 服务开发",
+  "summary": "构建和测试 MCP 服务，设计工具参数、错误处理与分页，支持 Python 或 TypeScript 的 stdio 与 HTTP 服务。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "MCP",
+    "Python",
+    "TypeScript"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "mcp-builder",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-mcp-builder/skill.zip",
+      "size": 72360,
+      "sha256": "ca5a8a35cb6c3c7a59ff7809b32d4768c17c75c2947b4aafd830c95bcf3785e0",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

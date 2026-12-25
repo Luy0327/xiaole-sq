@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-superpowers-session-diagnostics",
+  "kind": "skill",
+  "title": "Superpowers · 工作流会话复盘",
+  "summary": "Superpowers：在用户要求时分析指定会话导出与工程过程，定位重复工作、计划偏离、证据缺口和时间开销。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Superpowers",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "superpowers-session-diagnostics",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-superpowers-session-diagnostics/skill.zip",
+      "size": 32016,
+      "sha256": "00aadaed1c0ae9536c4b17abbfea39ecb5f6a69c89026a607e3310c4e747f721",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

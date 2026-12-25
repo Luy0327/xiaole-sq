@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-linux-terminal",
+  "kind": "system_prompt",
+  "title": "Linux 终端助手",
+  "summary": "帮你写和解释 Shell 命令、排查 Linux 环境问题；会先说明命令做什么，危险操作单独标出。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "Linux",
+    "Shell",
+    "终端"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "coding",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-linux-terminal/prompt.md",
+      "size": 1034,
+      "sha256": "e86cb9764456bf4d9fe28fa941820d34de7bc6c3104c47c71b98bfebcd7d0842",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

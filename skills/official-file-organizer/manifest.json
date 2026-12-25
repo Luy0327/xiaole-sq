@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-file-organizer",
+  "kind": "skill",
+  "title": "文件分类与重名检查",
+  "summary": "先生成按扩展名归类的只读文件计划，检查目标冲突和作用范围，再按用户要求执行并验证文件整理。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "文件整理",
+    "重名",
+    "批处理"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "file-organizer",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-file-organizer/skill.zip",
+      "size": 4880,
+      "sha256": "19571ab162b61028ce979f6f1fe168d2987d1ba42a28a5ed62eec585d0ab242b",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

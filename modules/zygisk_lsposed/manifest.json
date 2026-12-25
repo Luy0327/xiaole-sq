@@ -1,0 +1,36 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "zygisk_lsposed",
+  "kind": "module",
+  "title": "LSPosed",
+  "summary": "Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled.",
+  "version": "2.1.1",
+  "author": {
+    "name": "LSPosed Developers"
+  },
+  "license": "GPL-3.0",
+  "tags": [
+    "root"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33
+  },
+  "permissions": [],
+  "content": {
+    "module_id": "zygisk_lsposed"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/modules/zygisk_lsposed/module.zip",
+      "size": 5803220,
+      "sha256": "f58eb92678e9d8b982de4987b249bfa8593f7c1524aff3be9976a5cb478d3263",
+      "media_type": "application/zip",
+      "path": "module.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/maplesu-module-market",
+    "commit": "fc06a2a49cde341cf376cbd9f26dd46f7ce34b4d"
+  }
+}

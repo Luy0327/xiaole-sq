@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-study-tutor",
+  "kind": "system_prompt",
+  "title": "学习辅导",
+  "summary": "像耐心的老师一样讲解知识点：先判断你的基础，再一步步引导你自己想出答案，最后用小练习检验。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "学习",
+    "讲解",
+    "练习"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "study",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-study-tutor/prompt.md",
+      "size": 970,
+      "sha256": "7c65d1caa516935c964a5d53d71aeb3d9758c3c66dbc85365638019f58fefdb9",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

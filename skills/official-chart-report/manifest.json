@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-chart-report",
+  "kind": "skill",
+  "title": "数据图表与结论报告",
+  "summary": "从表格或查询结果选择合适图表，核对单位、基线和统计口径，输出带证据与限制的数据报告。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "图表",
+    "报告",
+    "统计"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "chart-report",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-chart-report/skill.zip",
+      "size": 4016,
+      "sha256": "687a71133716e66d60ce94058d4f819f14ced5b1d2c4ba52150693da31758c7e",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

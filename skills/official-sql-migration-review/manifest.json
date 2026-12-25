@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-sql-migration-review",
+  "kind": "skill",
+  "title": "数据库迁移评审",
+  "summary": "检查数据库迁移的锁、约束、默认值、数据回填与回滚条件，在一致副本上验证前后兼容。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "SQL",
+    "迁移",
+    "数据库"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "sql-migration-review",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-sql-migration-review/skill.zip",
+      "size": 3995,
+      "sha256": "72b55807778a4564240972341d40ef7677b344bd1a8e0c6a09e905f9cb121bd1",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

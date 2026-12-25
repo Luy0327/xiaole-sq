@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-spaced-repetition",
+  "kind": "skill",
+  "title": "知识卡片与复习材料",
+  "summary": "把课程或笔记拆成可核对的问答卡片，避免模糊问题和一张卡塞多个知识点，并导出 UTF-8 TSV。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "记忆卡",
+    "Anki",
+    "学习"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "spaced-repetition",
+    "scenario": "study"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-spaced-repetition/skill.zip",
+      "size": 4975,
+      "sha256": "b13592a39fe19fd6d19e68f2e2961d3f8fdae3d6362c71e07bffdda5c22a3012",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-gh-fix-ci",
+  "kind": "skill",
+  "title": "GitHub Actions 故障定位",
+  "summary": "读取 PR 检查、GitHub Actions 日志和失败作业，提取可复现原因后修复并重新验证。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "GitHub",
+    "CI",
+    "测试"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "gh-fix-ci",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-gh-fix-ci/skill.zip",
+      "size": 14705,
+      "sha256": "3644dad660f51a725182545c55a983e08cda25547d6b401d67dc77a9a8162efc",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

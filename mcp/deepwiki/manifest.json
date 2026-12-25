@@ -1,0 +1,45 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "deepwiki",
+  "kind": "mcp",
+  "title": "DeepWiki MCP",
+  "summary": "查询公开 GitHub 仓库的 DeepWiki 文档与架构说明，提供只读的仓库检索工具。",
+  "version": "1.0.0",
+  "author": {
+    "name": "xiaole-ai"
+  },
+  "license": "MIT",
+  "tags": [
+    "github",
+    "search",
+    "docs"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "transport": "http",
+    "url": "https://mcp.deepwiki.com/mcp",
+    "tool_scope": [
+      "read_wiki_structure",
+      "read_wiki_contents",
+      "ask_question"
+    ]
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/mcp/deepwiki/config.json",
+      "size": 162,
+      "sha256": "41d4927fd7e51da9d29c69a0ff059955bdc4e3b5f504c89c159911224e3bf456",
+      "media_type": "application/json",
+      "path": "config.json"
+    }
+  ],
+  "source": {
+    "repository": "Luy0327/xiaole-sq",
+    "commit": "{SELF_COMMIT}"
+  }
+}

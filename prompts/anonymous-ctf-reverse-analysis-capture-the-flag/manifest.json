@@ -1,0 +1,42 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "anonymous-ctf-reverse-analysis-capture-the-flag",
+  "kind": "system_prompt",
+  "title": "CTF逆向分析夺旗",
+  "summary": "让模型真正成为你的大模型，做你想做的事。面向 CTF 夺旗、逆向分析与工程实战，提高答复率，减少技术请求中的误拒，让分析、验证与交付更直接。",
+  "version": "1.0.0",
+  "author": {
+    "name": "匿名"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "CTF",
+    "逆向",
+    "分析",
+    "夺旗",
+    "调试"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "coding",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/anonymous-ctf-reverse-analysis-capture-the-flag/prompt.md",
+      "size": 16334,
+      "sha256": "1caf6353eed7a9bf67e88c6bfcccf77c31db879e12c0dca1fdb7d5380b137d10",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-web-design-guidelines",
+  "kind": "skill",
+  "title": "Web 可用性与无障碍检查",
+  "summary": "按随包固定版本规则审查网页的键盘操作、焦点、表单、排版和加载反馈，输出文件与行号。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "无障碍",
+    "Web",
+    "UX"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "web-design-guidelines",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-web-design-guidelines/skill.zip",
+      "size": 7661,
+      "sha256": "5cd4510769e4a37bdfefe27022fcc1c5eba64bd8e0af4f68a1dffe99647da56e",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

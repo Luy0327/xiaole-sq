@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-sqlite-analysis",
+  "kind": "skill",
+  "title": "SQLite 只读分析",
+  "summary": "只读检查 SQLite 表结构、索引与视图，再用有界查询回答数据问题，适用于本地数据库分析而非迁移执行。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "SQLite",
+    "SQL",
+    "数据分析"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "sqlite-analysis",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-sqlite-analysis/skill.zip",
+      "size": 4830,
+      "sha256": "685ce90838a166ed38a23dc6b3b1191465a31ca7ac9b6df556d97eb3053339ea",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

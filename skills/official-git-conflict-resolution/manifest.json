@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-git-conflict-resolution",
+  "kind": "skill",
+  "title": "Git 合并冲突处理",
+  "summary": "根据当前 merge 或 rebase 状态理解冲突两侧意图，做最小合并并核对测试与最终差异。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "Git",
+    "合并",
+    "冲突"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "git-conflict-resolution",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-git-conflict-resolution/skill.zip",
+      "size": 3973,
+      "sha256": "8ae42d6dbedc54e7fd49b336dd0df301120aaf10fd6f2c3cccb2a1495a192ff3",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "hma_oss_zygisk",
+  "kind": "module",
+  "title": "HMA-OSS Zygisk",
+  "summary": "A Zygisk backend for HMA-OSS",
+  "version": "1.0.0",
+  "author": {
+    "name": "frknkrc44"
+  },
+  "license": "GPL-3.0",
+  "tags": [
+    "root"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33
+  },
+  "permissions": [],
+  "content": {
+    "module_id": "hma_oss_zygisk"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/modules/hma_oss_zygisk/module.zip",
+      "size": 2743824,
+      "sha256": "be364502b3d34510c856a742bbb67d91560ec033dcaef06e431991a1ba3a98ec",
+      "media_type": "application/zip",
+      "path": "module.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/maplesu-module-market",
+    "commit": "fc06a2a49cde341cf376cbd9f26dd46f7ce34b4d"
+  }
+}

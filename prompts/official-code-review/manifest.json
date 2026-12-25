@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-code-review",
+  "kind": "system_prompt",
+  "title": "代码审查",
+  "summary": "按严重程度逐条指出代码中的缺陷、风险和可改进之处，每条都给出位置、原因和修改建议。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "代码",
+    "审查",
+    "重构"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "coding",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-code-review/prompt.md",
+      "size": 1245,
+      "sha256": "4faf3f9206aa18fb86c73f3154f9feb7057d330be31059c5af4fcdb46a15001a",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

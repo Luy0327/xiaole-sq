@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-phone-data-entry",
+  "kind": "skill",
+  "title": "手机表单与批量录入",
+  "summary": "把用户提供的数据准确录入手机表单，处理字段映射、重复记录、键盘与提交后的结果核对。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "表单",
+    "数据录入",
+    "手机操控"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "phone-data-entry",
+    "scenario": "phone"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-phone-data-entry/skill.zip",
+      "size": 3958,
+      "sha256": "0335f8c3603163566ca780a12343f136a8da5d07071182eabe24c4244b52f091",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

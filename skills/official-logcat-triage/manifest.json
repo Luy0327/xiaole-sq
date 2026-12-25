@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-logcat-triage",
+  "kind": "skill",
+  "title": "Logcat 崩溃分析",
+  "summary": "分析 Android 崩溃日志、ANR 和 logcat 输出，定位最可能的原因并给出修复步骤。用户贴出崩溃堆栈、日志片段或描述应用闪退、卡死时使用。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "Android",
+    "崩溃",
+    "日志"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "logcat-triage",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-logcat-triage/skill.zip",
+      "size": 2015,
+      "sha256": "468505ae7b7bc31aac83c7797807ae82e49d8879b89251f6b1148dc257428a45",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

@@ -1,0 +1,63 @@
+name: Community catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore:
+      - catalog/index.json
+      - README.md
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run catalog tests
+        run: python -m unittest discover -s scripts/tests -v
+      - name: Validate manifests and packages
+        env:
+          GH_BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: |
+          if [ -n "$GH_BASE_REF" ]; then
+            git fetch origin "$GH_BASE_REF"
+            python scripts/validate_catalog.py --base-ref "origin/$GH_BASE_REF"
+          else
+            python scripts/validate_catalog.py
+          fi
+          python scripts/validate_packages.py
+
+  build-index:
+    if: github.event_name == 'push'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate pinned index
+        run: python scripts/build_index.py --commit "${GITHUB_SHA}" --output catalog/index.json
+      - name: Commit generated index
+        run: |
+          if git diff --quiet -- catalog/index.json; then
+            echo "Catalog index is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/index.json
+          git commit -m "chore: rebuild community catalog index"
+          git push

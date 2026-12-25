@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-localization-review",
+  "kind": "skill",
+  "title": "应用多语言资源核验",
+  "summary": "检查应用多语言资源的缺失键、格式参数、复数、转义和术语一致性，定位到具体资源文件。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "本地化",
+    "Android",
+    "占位符"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "localization-review",
+    "scenario": "translation"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-localization-review/skill.zip",
+      "size": 4020,
+      "sha256": "fa8817ef5925d4c206d7a4bf75e5d5049a0cb5b21002989aff50f4c2bb4af6a2",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

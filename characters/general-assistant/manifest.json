@@ -1,0 +1,38 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "general-assistant",
+  "kind": "character",
+  "title": "通用助手",
+  "summary": "日常问答与任务处理的默认人设：先给结论，再补必要的理由和步骤。",
+  "version": "1.0.0",
+  "author": {
+    "name": "xiaole-ai"
+  },
+  "license": "MIT",
+  "tags": [
+    "assistant",
+    "general"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "spec": "chara_card_v2"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/characters/general-assistant/character.json",
+      "size": 667,
+      "sha256": "0467cc4ecca12e7b733d45ef93b406974ee8a0c9215dc2e59632bcb93aa0e37d",
+      "media_type": "application/json",
+      "path": "character.json"
+    }
+  ],
+  "source": {
+    "repository": "Luy0327/xiaole-sq",
+    "commit": "{SELF_COMMIT}"
+  }
+}

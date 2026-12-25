@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-aspnet-core",
+  "kind": "skill",
+  "title": "ASP.NET Core 开发",
+  "summary": "开发和评审 ASP.NET Core 应用，按随包参考资料处理 API、认证、依赖注入、测试和部署。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "ASP.NET",
+    "CSharp",
+    "后端"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "aspnet-core",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-aspnet-core/skill.zip",
+      "size": 28870,
+      "sha256": "6aaa8201d93084b37105108b666fb62cd3e4462fd874749fdc9ca80ad1b0c971",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

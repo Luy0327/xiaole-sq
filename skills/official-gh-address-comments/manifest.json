@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-gh-address-comments",
+  "kind": "skill",
+  "title": "GitHub 评审意见处理",
+  "summary": "定位当前 GitHub PR 的评审意见，逐条关联代码、落实修复并记录回复依据。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "GitHub",
+    "PR",
+    "代码评审"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "gh-address-comments",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-gh-address-comments/skill.zip",
+      "size": 11860,
+      "sha256": "2a23a5708c4f4f1c1b8b52bd9d5d4d3942fd1d4af29d27ba17790be0982371f6",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

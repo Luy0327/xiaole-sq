@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-source-fact-check",
+  "kind": "skill",
+  "title": "引用与事实逐项核对",
+  "summary": "将文章或报告里的可验证主张拆成证据表，检查原始来源、日期、适用范围与引用准确性。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "事实核查",
+    "引用",
+    "研究"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "source-fact-check",
+    "scenario": "study"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-source-fact-check/skill.zip",
+      "size": 4018,
+      "sha256": "1ace7bd1f05c53b000a9bd7c43b9f20931d067b23c8a61ed224d21f6e0958b69",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

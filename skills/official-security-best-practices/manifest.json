@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-security-best-practices",
+  "kind": "skill",
+  "title": "应用安全代码评审",
+  "summary": "按用户指定范围评审 Python、JavaScript、TypeScript 或 Go 应用的安全实现，给出文件位置、影响与可验证修复。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "安全",
+    "Python",
+    "TypeScript"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "security-best-practices",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-security-best-practices/skill.zip",
+      "size": 142530,
+      "sha256": "7f9519f515b0c5e20bf5c449024f20eff705d0f5d9476a735192cfe0831965a7",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

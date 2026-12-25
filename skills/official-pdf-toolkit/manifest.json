@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-pdf-toolkit",
+  "kind": "skill",
+  "title": "PDF 处理工具箱",
+  "summary": "拆分、合并、提取和填写 PDF，按任务选择随包脚本；作为内置 PDF Skill 的可选进阶工具包。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "PDF",
+    "OCR",
+    "表单"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "pdf-toolkit",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-pdf-toolkit/skill.zip",
+      "size": 42262,
+      "sha256": "927fa1c27650386072bbc87f69457e289b16f3053cd1a2d8c4f2f487566b7e77",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

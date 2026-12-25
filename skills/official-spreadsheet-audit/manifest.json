@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-spreadsheet-audit",
+  "kind": "skill",
+  "title": "表格公式与外链审计",
+  "summary": "检查 XLSX 的公式缓存、错误单元格、隐藏工作表和外部链接，形成可复查的问题清单。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "Excel",
+    "公式",
+    "数据核对"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "spreadsheet-audit",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-spreadsheet-audit/skill.zip",
+      "size": 5195,
+      "sha256": "f5334bd3d8394e97ac12c2e839abfc149210ec3d34061c68231802f292a3bf6d",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

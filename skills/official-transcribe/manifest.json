@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-transcribe",
+  "kind": "skill",
+  "title": "音频转写与说话人整理",
+  "summary": "使用随包脚本转写音频，按任务选择时间戳、说话人分离或纯文本，并记录语言与实际识别结果。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "ASR",
+    "转写",
+    "音频"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "transcribe",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-transcribe/skill.zip",
+      "size": 12886,
+      "sha256": "5506532fe3f621e561b83f1cf0089ca59a828c2f09c4773ed832e49892be61e6",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

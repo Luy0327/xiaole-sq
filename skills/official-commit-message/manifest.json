@@ -1,0 +1,39 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-commit-message",
+  "kind": "skill",
+  "title": "提交信息助手",
+  "summary": "根据代码改动（git diff、改动说明或文件列表）写 Git 提交信息。用户要求写提交信息、整理 commit、或准备提交代码时使用。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "Git",
+    "提交信息"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "commit-message",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-commit-message/skill.zip",
+      "size": 1006,
+      "sha256": "8a658e042f70d6512057d0652ca72470e711eab5807d663ac4c96e6d4a1173ef",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

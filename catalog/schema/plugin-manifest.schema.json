@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Luy0327/xiaole-sq/blob/main/catalog/schema/plugin-manifest.schema.json",
+  "title": "xiaole plugin manifest fields",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["package_name", "apk_version_code", "apk_version_name", "signing_certificate_sha256", "host_api", "android_permissions"],
+  "properties": {
+    "package_name": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+$"},
+    "apk_version_code": {"type": "integer", "minimum": 1},
+    "apk_version_name": {"type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(-[0-9A-Za-z.-]+)?(\\+[0-9A-Za-z.-]+)?$"},
+    "signing_certificate_sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+    "host_api": {"const": "xiaole.plugin.v1"},
+    "android_permissions": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "capabilities": {"type": "array", "items": {"type": "string", "pattern": "^[a-z][a-z0-9]*(\\.[a-z][a-z0-9]*)+$"}, "uniqueItems": true}
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-csv-cleaning",
+  "kind": "skill",
+  "title": "CSV 数据质量与清洗",
+  "summary": "检查 CSV 的编码、列结构、空值、重复列和异常行，再按明确规则生成可追溯的清洗副本。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "CSV",
+    "数据清洗",
+    "编码"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "csv-cleaning",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-csv-cleaning/skill.zip",
+      "size": 5144,
+      "sha256": "32d2dd1f58f975503dd67fe601ce2e283fda35174b106b17182c2701f6501117",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

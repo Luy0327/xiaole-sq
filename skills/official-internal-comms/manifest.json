@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-internal-comms",
+  "kind": "skill",
+  "title": "团队沟通与项目通报",
+  "summary": "根据真实项目材料起草进度通报、内部公告与 FAQ，按沟通类型选用随包模板。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "团队沟通",
+    "项目通报",
+    "FAQ"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "internal-comms",
+    "scenario": "writing"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-internal-comms/skill.zip",
+      "size": 27010,
+      "sha256": "823b2abb9f3189ce78a3d90fdba1d2504c5cf6b30abcfa6f48088086d8cdd35f",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

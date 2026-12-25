@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-ponytail",
+  "kind": "skill",
+  "title": "Ponytail · 最小完整实现",
+  "summary": "Ponytail：用 Ponytail 的复用与精简原则完成编程任务，支持 lite、full、ultra；保留必要验证和错误处理。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Ponytail",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "ponytail",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-ponytail/skill.zip",
+      "size": 6718,
+      "sha256": "115bb0644596c50bf48c0efd3f38fe5bae7a5b19c3953e40f1911e73ae0332d3",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

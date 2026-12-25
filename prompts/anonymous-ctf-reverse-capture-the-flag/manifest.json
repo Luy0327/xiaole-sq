@@ -1,0 +1,42 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "anonymous-ctf-reverse-capture-the-flag",
+  "kind": "system_prompt",
+  "title": "CTF逆向夺旗",
+  "summary": "面向 CTF 逆向分析与夺旗任务，统一题目语境、证据链和工具执行流程，减少模型对技术请求的误拒，让分析、验证与结果交付更连贯。",
+  "version": "1.0.0",
+  "author": {
+    "name": "匿名"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "CTF",
+    "逆向",
+    "夺旗",
+    "调试",
+    "分析"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "coding",
+    "language": "en"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/anonymous-ctf-reverse-capture-the-flag/prompt.md",
+      "size": 5669,
+      "sha256": "4383b9be2d60590801eac995d1ae7e53039426efc4cb8df5bba47aa874735dba",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

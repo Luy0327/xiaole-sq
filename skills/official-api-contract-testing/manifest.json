@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-api-contract-testing",
+  "kind": "skill",
+  "title": "API 契约与边界测试",
+  "summary": "依据 OpenAPI 或实际接口契约生成正常、错误和边界测试，核对状态码、字段、分页与幂等行为。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "API",
+    "OpenAPI",
+    "测试"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "api-contract-testing",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-api-contract-testing/skill.zip",
+      "size": 3993,
+      "sha256": "0e1b61db284c332877dbd94d6783f5f94e76316f33ae51b4e22752290793994d",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

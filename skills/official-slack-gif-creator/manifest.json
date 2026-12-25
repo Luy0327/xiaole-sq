@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-slack-gif-creator",
+  "kind": "skill",
+  "title": "聊天动图制作",
+  "summary": "制作适合聊天发送的 GIF，检查尺寸、帧率、文件大小和循环效果，提供压缩与绘制辅助脚本。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "GIF",
+    "动画",
+    "图片"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "slack-gif-creator",
+    "scenario": "other"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-slack-gif-creator/skill.zip",
+      "size": 32886,
+      "sha256": "02c008a0544c91946f8c43f4c52cc2463013b2b4a54a7a3048e37ddf1d01880a",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

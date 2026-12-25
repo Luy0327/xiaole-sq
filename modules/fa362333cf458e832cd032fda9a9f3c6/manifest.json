@@ -1,0 +1,36 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "fa362333cf458e832cd032fda9a9f3c6",
+  "kind": "module",
+  "title": "文件系统隐藏 SUSFS",
+  "summary": "提供文件隐藏、状态伪装、重定向，以及内核版本伪装、启动信息修改、内核模块隐藏、AVC 日志伪装等 SUSFS 功能。在原 SUSFS 项目基础上优化，支持规则独立作用域调整、按域豁免，并提供可视化 WebUI 配置。",
+  "version": "0.3.11",
+  "author": {
+    "name": "斓梦语、SUSFS4KSU-LKM"
+  },
+  "license": "GPL-3.0",
+  "tags": [
+    "root"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33
+  },
+  "permissions": [],
+  "content": {
+    "module_id": "fa362333cf458e832cd032fda9a9f3c6"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/modules/fa362333cf458e832cd032fda9a9f3c6/module.zip",
+      "size": 4463450,
+      "sha256": "a3e6ed22ff9b352e71d712a5d7523c8cc5628b8f48edd8a3eaaf71313752aea3",
+      "media_type": "application/zip",
+      "path": "module.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/maplesu-module-market",
+    "commit": "fc06a2a49cde341cf376cbd9f26dd46f7ce34b4d"
+  }
+}

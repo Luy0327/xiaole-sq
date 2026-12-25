@@ -1,0 +1,47 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "note-keeper",
+  "kind": "plugin",
+  "title": "笔记整理",
+  "summary": "把对话里的要点、决定和待办整理成可检索的笔记。",
+  "version": "1.0.0",
+  "author": {
+    "name": "xiaole-ai"
+  },
+  "license": "MIT",
+  "tags": [
+    "productivity",
+    "notes"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "note-keeper"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/plugins/note-keeper/plugin.zip",
+      "size": 530,
+      "sha256": "a70d861a0f56ea6e30c25fd8170f9ababae8122f407f248c0ffeb938d343d876",
+      "media_type": "application/zip",
+      "path": "plugin.zip"
+    }
+  ],
+  "source": {
+    "repository": "Luy0327/xiaole-sq",
+    "commit": "{SELF_COMMIT}"
+  },
+  "package_name": "io.github.luy.xiaoleai.plugin.notekeeper",
+  "apk_version_code": 1,
+  "apk_version_name": "1.0.0",
+  "signing_certificate_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "host_api": "xiaole.plugin.v1",
+  "android_permissions": [],
+  "capabilities": [
+    "community.read"
+  ]
+}

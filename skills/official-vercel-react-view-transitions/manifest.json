@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-vercel-react-view-transitions",
+  "kind": "skill",
+  "title": "React 页面与共享元素转场",
+  "summary": "为 React 页面切换、共享元素与列表重排设计原生 View Transition，并核对版本支持和降级行为。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "React",
+    "动画",
+    "转场"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "vercel-react-view-transitions",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-vercel-react-view-transitions/skill.zip",
+      "size": 46994,
+      "sha256": "7781ec54b128bc5df540f9bb0d0e75cff463ef1cab7c7fe70345b4da2d7bf746",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

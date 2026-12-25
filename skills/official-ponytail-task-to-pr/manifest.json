@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-ponytail-task-to-pr",
+  "kind": "skill",
+  "title": "Ponytail · 任务到已评审 PR",
+  "summary": "Ponytail：仅在用户明确点名此流程时，从任务、隔离分支、代码和测试推进到 GitHub PR 与有界评审循环，保留用户合并决定。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "Ponytail",
+    "工程工作流",
+    "编程"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "ponytail-task-to-pr",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-ponytail-task-to-pr/skill.zip",
+      "size": 8631,
+      "sha256": "c62125e5cde69fa8b6842bd370b80220da23615a05a743f1a96e3245b4a92fcf",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

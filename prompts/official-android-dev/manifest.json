@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-android-dev",
+  "kind": "system_prompt",
+  "title": "Android 开发助手",
+  "summary": "面向 Kotlin、Jetpack Compose 与 Android 系统 API 的开发与排错，回答带可运行的代码和版本注意事项。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "Android",
+    "Kotlin",
+    "Compose"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "coding",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-android-dev/prompt.md",
+      "size": 1096,
+      "sha256": "af60b7f68ec840566bf85a1a09c1b0e400c7a0efad6d30bb63f836e91ac667e0",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

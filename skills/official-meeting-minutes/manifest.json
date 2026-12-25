@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-meeting-minutes",
+  "kind": "skill",
+  "title": "会议纪要与行动项",
+  "summary": "从转写或会议记录提炼议题、决定、待办和未决问题，保留负责人、期限及时间戳证据。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "会议",
+    "纪要",
+    "行动项"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "meeting-minutes",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-meeting-minutes/skill.zip",
+      "size": 3984,
+      "sha256": "ac9f3f66be9026e0e1af8c230ae5bb3a5cd4448014a6ce23eaa72419e0f2f215",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

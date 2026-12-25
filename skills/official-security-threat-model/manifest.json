@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-security-threat-model",
+  "kind": "skill",
+  "title": "仓库威胁建模",
+  "summary": "基于仓库证据梳理资产、信任边界、入口与滥用路径，按可复现影响排序缓解措施。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "安全",
+    "架构",
+    "威胁建模"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "security-threat-model",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-security-threat-model/skill.zip",
+      "size": 15304,
+      "sha256": "5726cbaf9a88d7a8cabdadeb9209a61ee77c2aaf3a0ac8da66b6b5025654e4f2",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

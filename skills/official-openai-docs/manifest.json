@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-openai-docs",
+  "kind": "skill",
+  "title": "OpenAI API 文档检索",
+  "summary": "依据官方文档回答 OpenAI API、模型与开发工具问题；优先使用文档 MCP，缺少时检索官方站点。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "OpenAI",
+    "API",
+    "文档"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "openai-docs",
+    "scenario": "coding"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-openai-docs/skill.zip",
+      "size": 33153,
+      "sha256": "72214cafc362f64bdf31ca5cd41488944687a1c9dbad74d8f884b1b64e0cfc9e",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

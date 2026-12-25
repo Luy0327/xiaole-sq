@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-jupyter-notebook",
+  "kind": "skill",
+  "title": "Jupyter 实验与教程",
+  "summary": "用随包模板生成或整理可从头执行的 Jupyter Notebook，支持实验分析和教学演示两类结构。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "Apache-2.0",
+  "tags": [
+    "Jupyter",
+    "Python",
+    "Notebook"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "jupyter-notebook",
+    "scenario": "study"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-jupyter-notebook/skill.zip",
+      "size": 17661,
+      "sha256": "6e8ac08ddf735d657b78387709699da2b9d8b8027bdfceec6927ff102a92900a",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

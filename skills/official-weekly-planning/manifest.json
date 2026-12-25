@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-weekly-planning",
+  "kind": "skill",
+  "title": "周报与下周计划",
+  "summary": "把工作记录整理成基于结果的周报，并按依赖、截止时间和实际可用时间形成下周计划。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "周报",
+    "计划",
+    "工作总结"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "weekly-planning",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-weekly-planning/skill.zip",
+      "size": 3943,
+      "sha256": "3f755f028f374f90e651d910e55bd53f33aa1072af9d347d2e3e93c6a6397f3c",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

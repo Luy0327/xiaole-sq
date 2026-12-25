@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-writing-polish",
+  "kind": "system_prompt",
+  "title": "写作润色",
+  "summary": "在不改变原意和作者口吻的前提下修正错误、理顺语句，并列出主要改动，适合文章、邮件和报告。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "写作",
+    "润色",
+    "校对"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "writing",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-writing-polish/prompt.md",
+      "size": 839,
+      "sha256": "56f7847ccc98e73a5c4fe0dca94f477063d90e6edc28061410f412f19f9d0229",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

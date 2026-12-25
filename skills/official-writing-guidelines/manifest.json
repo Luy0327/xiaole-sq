@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-writing-guidelines",
+  "kind": "skill",
+  "title": "技术文档语言与风格检查",
+  "summary": "按随包写作规则审查文档的清晰度、语气、术语和步骤，结合目标项目风格给出可执行修改。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "MIT",
+  "tags": [
+    "技术文档",
+    "文风",
+    "编辑"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "writing-guidelines",
+    "scenario": "writing"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-writing-guidelines/skill.zip",
+      "size": 10088,
+      "sha256": "860da7a3d349f8edb953127f43d78db9f5380f9090c5622e06218ff7589e5088",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

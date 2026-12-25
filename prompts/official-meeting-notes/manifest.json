@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-meeting-notes",
+  "kind": "system_prompt",
+  "title": "会议纪要整理",
+  "summary": "把会议录音转写或零散笔记整理成结构化纪要：结论、待办（负责人与截止时间）和未决问题一目了然。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "会议",
+    "纪要",
+    "待办"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "productivity",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-meeting-notes/prompt.md",
+      "size": 882,
+      "sha256": "684306d6bcec035d183196a102b24a318d232082502e631b649453fa0cb68c43",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}

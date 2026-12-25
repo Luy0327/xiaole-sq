@@ -1,0 +1,39 @@
+{
+  "schema": "xiaole.community.categories.v1",
+  "categories": {
+    "system_prompt": [
+      "writing",
+      "coding",
+      "research",
+      "planning"
+    ],
+    "skill": [
+      "development",
+      "productivity",
+      "research",
+      "automation"
+    ],
+    "mcp": [
+      "files",
+      "search",
+      "developer-tools",
+      "productivity"
+    ],
+    "character": [
+      "assistant",
+      "story",
+      "roleplay"
+    ],
+    "plugin": [
+      "productivity",
+      "developer-tools",
+      "automation"
+    ],
+    "module": [
+      "root",
+      "hide",
+      "security",
+      "utility"
+    ]
+  }
+}

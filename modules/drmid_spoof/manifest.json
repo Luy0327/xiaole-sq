@@ -1,0 +1,36 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "drmid_spoof",
+  "kind": "module",
+  "title": "伪装DrmID",
+  "summary": "在系统 DRM 服务内改写 Widevine deviceUniqueId，不依赖 Zygisk。",
+  "version": "1.0.0",
+  "author": {
+    "name": "@time_pd"
+  },
+  "license": "GPL-3.0",
+  "tags": [
+    "root"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33
+  },
+  "permissions": [],
+  "content": {
+    "module_id": "drmid_spoof"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/modules/drmid_spoof/module.zip",
+      "size": 29844,
+      "sha256": "e3fb544858048851164f18001aacde0227e6d1925acddcc5fbef4f333fcac3c0",
+      "media_type": "application/zip",
+      "path": "module.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/maplesu-module-market",
+    "commit": "fc06a2a49cde341cf376cbd9f26dd46f7ce34b4d"
+  }
+}

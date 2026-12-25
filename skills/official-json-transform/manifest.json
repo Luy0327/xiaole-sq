@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-json-transform",
+  "kind": "skill",
+  "title": "JSON 与 JSONL 转换核验",
+  "summary": "验证 JSON 或 JSONL 的结构，明确字段映射后做筛选、展开、合并与格式转换，并核对记录数量。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "JSON",
+    "JSONL",
+    "数据转换"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "skill_id": "json-transform",
+    "scenario": "productivity"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/skills/official-json-transform/skill.zip",
+      "size": 4845,
+      "sha256": "fa678643892d858c29de79a1cb75c693abae79fc4ee123f5c6e42b708b24059d",
+      "media_type": "application/zip",
+      "path": "skill.zip"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Skills",
+    "commit": "c78d05024f4225f102a1db633d3c2533d745e833"
+  }
+}

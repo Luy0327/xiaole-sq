@@ -1,0 +1,40 @@
+{
+  "schema": "xiaole.community.item.v1",
+  "id": "official-phone-operator",
+  "kind": "system_prompt",
+  "title": "手机操控助手",
+  "summary": "用于让 Agent 操作手机完成任务：先确认目标和步骤，每一步观察屏幕结果再继续，遇到支付和隐私页面先停下询问。",
+  "version": "1.0.0",
+  "author": {
+    "name": "official"
+  },
+  "license": "CC0-1.0",
+  "tags": [
+    "手机",
+    "自动化",
+    "Agent"
+  ],
+  "min_app_version": "3.1.1",
+  "compatibility": {
+    "android_min_sdk": 33,
+    "agent_api": "v1"
+  },
+  "permissions": [],
+  "content": {
+    "scenario": "phone",
+    "language": "zh-CN"
+  },
+  "artifacts": [
+    {
+      "url": "https://raw.githubusercontent.com/Luy0327/xiaole-sq/{SELF_COMMIT}/prompts/official-phone-operator/prompt.md",
+      "size": 1112,
+      "sha256": "1bef79b55aff43bab0a96ff433af75121894182a23cffe9a53b8a4e437602670",
+      "media_type": "text/markdown",
+      "path": "prompt.md"
+    }
+  ],
+  "source": {
+    "repository": "FengQiuFQ/Maple_Prompts",
+    "commit": "2360575293350e69b55793a55d23d90edaad9c11"
+  }
+}
